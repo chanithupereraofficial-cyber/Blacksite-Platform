@@ -1,5 +1,6 @@
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 # Blacksite-Platform
 =======
 # BLACKSITE: 15 — Immersive First-Person Cybersecurity CTF
@@ -163,3 +164,6 @@ MIT © 2026 BLACKSITE: 15 Team. Created for cybersecurity education and immersiv
 =======
 # Blacksite-Platform
 >>>>>>> fedfb2bb6c08d0beb07c9e67964bd63858cd5e03
+=======
+# Blacksite-Platform
+>>>>>>> 4d2d52cb48655f71f8e08695524f629ef07f1197
